@@ -1,0 +1,14 @@
+Channel: #jughyd
+EasyAccess: WebClient
+
+IRC Client
+You can find list of IRC Clients Here or Here. If you are a FireFox user you can add Chatzilla plugin. Mac LimeChat. Linux XChat
+
+Commands
+Once you inside IRC client:
+/nick <yourname> - for chatting in IRC. Your proper name is recommended. No funny names.
+/server irc.freenode.net - opening the server
+/msg nickserv register <password> <email> - Make sure you have set /nick <name> with a proper name.
+Your nick is your username
+/msg nickserv identify <password> - to login to the server. Make sure you have set /nick properly.
+/join #jughyd - enter into jughyd channel.
