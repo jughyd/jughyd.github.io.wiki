@@ -1,4 +1,4 @@
-<h2> Welcome to Official Java User Group Hyderabad site repository</h2>
+<h2> Welcome to Official JUG Hyderabad site repository</h2>
 
 The site is created using [JBake](http://jbake.org/). 
 Feel free to raise pull requests to improve the site. 
